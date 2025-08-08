@@ -1,0 +1,38 @@
+### get user
+
+GET http://localhost:3000/user
+
+### get user by id
+Get http://localhost:3000/user/5
+
+### create user
+POST http://localhost:3000/user
+Content-Type: application/json
+
+{
+    "name": "John Doe",
+    "email": "singh@gmai.com",
+    "password": "123456"
+}
+
+### update user
+PATCH  http://localhost:3000/user/5
+Content-Type: application/json
+
+{
+    "name": "John Doe",
+    "email": "singh@gmail.com",
+    "password": 123456
+}
+
+### delete user 
+DELETE http://localhost:3000/user/1
+
+### auth user
+POST http://localhost:3000/auth/login
+Content-Type: application/json
+
+{
+    "email": "singh@gmail.com",
+    "password": "123456"
+}

@@ -1,0 +1,43 @@
+### get user
+
+GET http://localhost:3000/user
+
+### get user by id
+Get http://localhost:3000/user/5
+
+### create user
+POST http://localhost:3000/user
+Content-Type: application/json
+
+{
+    "name": "Jo",
+    "email": "singhkaushal123@gmail.com",
+    "password": "123456"
+}
+
+### update user
+PATCH  http://localhost:3000/user/5
+Content-Type: application/json
+
+{
+    "name": "John Doe",
+    "email": "singh@gmail.com",
+    "password": 123456
+}
+
+### delete user 
+DELETE http://localhost:3000/user/1
+
+
+### auth user
+POST http://localhost:3000/auth/login
+Content-Type: application/json
+
+{
+    "email": "singhkaushal123@gmail.com",
+    "password": "123456"
+}
+
+### profile
+GET http://localhost:3000/profile
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6InNpbmdoa2F1c2hhbDEyM0BnbWFpbC5jb20iLCJzdWIiOjEyLCJpYXQiOjE3NDEwMDc1MDMsImV4cCI6MTc0MTAwNzU2M30.571px1Gj5RFpkhykY4-28LJHQWOtbAFvuV53cnA7x_s
